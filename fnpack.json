@@ -1,4 +1,35 @@
 {
+  "lunatv-enhanced": {
+    "display_name": "LunaTV Enhanced",
+    "desc": "基于 MoonTV 深度二次开发的全功能影视聚合播放平台，新增 YouTube 集成、网盘搜索、AI 推荐、短剧功能、IPTV 直播、Bangumi 动漫、播放统计、弹幕系统等 50+ 重大功能增强，打造极致的在线观影体验。",
+    "platform": [
+      "x86"
+    ],
+    "categories": [
+      "影音娱乐"
+    ],
+    "icon_url": "./lunatv-enhanced/ICON.PNG",
+    "readme_url": "./lunatv-enhanced/README.md",
+    "bug_report_url": "https://github.com/fyzhu/lunatv-enhanced-fnos/issues",
+    "maintainer": "SzeMeng76",
+    "maintainer_url": "https://github.com/SzeMeng76/LunaTV",
+    "distributor": "fyzhu",
+    "distributor_url": "https://github.com/fyzhu/lunatv-enhanced-fnos",
+    "run_as": "package",
+    "install_type": "",
+    "is_docker": true,
+    "releases": {
+      "1.0.0": {
+        "packages": {
+          "x86": {
+            "download_url": "https://github.com/fyzhu/lunatv-enhanced-fnos/releases/download/v1.0.0/lunatv-enhanced_1.0.0_x86_64.fpk",
+            "sha256": "2e0f4ba3f08da37a9e719c5769a7a134fa63aec28ab45008db91683b994eb01c",
+            "size": 180825
+          }
+        }
+      }
+    }
+  },
   "pansou": {
     "display_name": "PanSou",
     "desc": "PanSou是一个高性能的网盘资源搜索API服务，支持TG搜索和自定义插件搜索。系统设计以性能和可扩展性为核心，支持并发搜索、结果智能排序和网盘类型分类。",
@@ -41,4 +72,5 @@
     "size": "375.36",
     "changelog": "注意：更新后请到官方应用商店配置应用端口号。如提示无法获取更新信息则需要到官方应用商店写在官方来源版本重新安装。 \n更新内容：\n支持自定义端口号，增强ws鉴权，修复已知bug（无论如何增强鉴权，不建议将端口号暴露到公网）"
   }
+  
 }

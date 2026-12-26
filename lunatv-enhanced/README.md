@@ -1,5 +1,5 @@
 # LunaTV Enhanced
-端口 808  
+端口 8964  
 
 
 LunaTV Enhanced For FNOS
